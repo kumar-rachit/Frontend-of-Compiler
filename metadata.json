@@ -1,0 +1,5 @@
+{
+  "name": "Compiler Visualizer",
+  "description": "An interactive multi-phase compiler frontend visualizer for learning compiler theory.",
+  "requestFramePermissions": []
+}
